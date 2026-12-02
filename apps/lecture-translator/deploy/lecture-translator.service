@@ -1,0 +1,16 @@
+[Unit]
+Description=NextAI course video subtitles
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/Desktop/openai-translator/apps/lecture-translator
+ExecStart=/usr/bin/env node dist-server/index.js
+Environment=HOST=0.0.0.0 PORT=8931
+EnvironmentFile=-%h/.config/lecture-translator/environment
+Restart=on-failure
+RestartSec=5
+UMask=0077
+
+[Install]
+WantedBy=default.target

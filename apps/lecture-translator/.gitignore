@@ -1,0 +1,10 @@
+node_modules/
+dist-server/
+client/dist/
+data/
+whisper/.venv/
+*.log
+test-results/
+playwright-report/
+
+client/public/downloads/focus-share.apk

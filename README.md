@@ -14,6 +14,10 @@
 - **17 种 LLM 服务商**：DeepSeek、OpenAI、Ollama、Claude、Gemini、Kimi、Moonshot、ChatGLM 等，OpenAI 兼容 API 均可接入
 - 整句朗读（TTS）、Markdown 渲染、生词本、快捷键、右键菜单等（上游功能）
 
+## 随译看 · YouTube 简体中文字幕
+
+手机或平板从 YouTube 分享视频到「专注观看」，家中台式机会下载视频、翻译字幕并保存进度。播放器保留原声，默认在画面内显示简体中文，也可以带着当前播放时间切回 YouTube。随译看使用独立的依赖与数据目录。安装、Android 分享入口和存储策略见[随译看部署与使用指南](apps/lecture-translator/README.md)。
+
 ## 安装（Chrome · Linux）
 
 一键脚本完成构建、打包、部署、策略配置：

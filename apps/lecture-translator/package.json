@@ -1,0 +1,37 @@
+{
+    "name": "nextai-lecture-translator",
+    "version": "0.1.0",
+    "private": true,
+    "description": "NextAI 课程同传:自托管 MIT OCW 视频双语字幕站",
+    "type": "module",
+    "scripts": {
+        "dev:server": "tsx watch server/index.ts",
+        "dev:client": "vite",
+        "build": "tsc --noEmit -p tsconfig.client.json && vite build && tsc -p tsconfig.server.json",
+        "start": "node dist-server/index.js",
+        "test": "vitest run",
+    "test:e2e": "pnpm build && playwright test",
+        "format": "prettier --write \"server/**/*.ts\" \"client/**/*.{ts,tsx,css}\""
+    },
+    "dependencies": {
+        "best-effort-json-parser": "^1.0.1",
+        "express": "^4.19.2",
+        "js-tiktoken": "^1.0.10"
+    },
+    "devDependencies": {
+        "@playwright/test": "1.34.3",
+        "@types/express": "^4.17.21",
+        "@types/node": "^22.5.0",
+        "@types/react": "^18.3.3",
+        "@types/react-dom": "^18.3.0",
+        "@vitejs/plugin-react": "^4.3.1",
+        "prettier": "^3.3.3",
+        "react": "^18.3.1",
+        "react-dom": "^18.3.1",
+        "react-router-dom": "^6.26.2",
+        "tsx": "^4.19.0",
+        "typescript": "^5.6.2",
+        "vite": "^5.4.3",
+        "vitest": "^2.1.1"
+    }
+}

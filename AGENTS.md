@@ -4,6 +4,7 @@
 - `src/browser-extension/` hosts extension surfaces (popup, options, background) and manifest tooling.
 - `src/tauri/` contains the React renderer for desktop windows, while `src/common/` keeps shared hooks, stores, and translator logic consumed by both targets.
 - `src-tauri/` is the Rust/Tauri backend for native commands, updates, and packaging; platform assets live in `src-tauri/resources` and `src-tauri/icons`.
+- `apps/lecture-translator/` is a standalone LAN video subtitle service with its own dependencies, builds, and tests. It deliberately keeps its server and player independent of `src/common/`.
 - Supporting content sits in `public/` (static assets), `scripts/` (build helpers), `docs/` (provider guides), and `e2e/` (Playwright specs). Build outputs land in `dist/` and long-lived bundles in `release/`.
 
 ## Build, Test, and Development Commands
